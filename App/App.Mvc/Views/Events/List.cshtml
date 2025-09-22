@@ -1,0 +1,39 @@
+﻿@{
+	var events = ViewBag.EventList;
+}
+
+
+<h2>Etkinlik Listesi</h2>
+
+<div class="container">
+	<div class="text-end">
+		<a href="/Events/Create" class="btn btn-success mb-3">Yeni Etkinlik Ekle</a>
+	</div>
+	<table class="table table-bordered table-hover">
+		<thead>
+			<tr>
+				<th>Id</th>
+				<th>Baslik</th>
+				<th>Aciklama</th>
+				<th>Tarih</th>
+				<th>Islemler</th>
+			</tr>
+		</thead>
+		<tbody>
+			@foreach (var e in events)
+			{
+				<tr>
+					<td>@e.Id</td>
+					<td>@e.Title</td>
+					<td>@e.Description</td>
+					<td>@e.Date</td>
+					<td>
+						<a href="/Events/Details/@e.Id" class="btn btn-info btn-sm">Detaylar</a>
+						<a href="/Events/Delete/@e.Id" class="btn btn-danger btn-sm">Sil</a>
+						<a href="/Events/Edit/@e.Id" class="btn btn-warning btn-sm">Güncelle</a>
+					</td>
+				</tr>
+			}
+		</tbody>
+	</table>
+</div>

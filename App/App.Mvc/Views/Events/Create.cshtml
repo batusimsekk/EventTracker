@@ -1,0 +1,23 @@
+﻿@model App.Mvc.Models.EventModel
+
+<h2>Yeni Etkinlik Oluştur</h2>
+
+<form method="post" action="/Events/Create">
+    <div class="mb-3">
+        <label for="Title" class="form-label">Başlık</label>
+        <input type="text" class="form-control" id="title" name="Title" required>
+    </div>
+
+    <div class="mb-3">
+        <label for="Description" class="form-label">Açıklama</label>
+        <textarea class="form-control" id="description" name="Description" rows="3" required></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label for="Date" class="form-label">Tarih</label>
+        <input type="datetime-local" class="form-control" id="date" name="Date" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+    <a href="/Events/List" class="btn btn-secondary">İptal</a>
+</form>

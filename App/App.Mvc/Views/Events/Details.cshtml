@@ -1,0 +1,24 @@
+﻿@model EventModel
+
+<h2>Etkinlik Detayları</h2>
+<div class="container">
+	<table class="table table-bordered table-hover w-auto">
+		<tr>
+			<th>Id</th>
+			<td>@Model.Id</td>
+		</tr>
+		<tr>
+			<th>Baslik</th>
+			<td>@Model.Title</td>
+		</tr>
+		<tr>
+			<th>Aciklama</th>
+			<td>@Model.Description</td>
+		</tr>
+		<tr>
+			<th>Tarih</th>
+			<td>@Model.Date</td>
+		</tr>
+	</table>
+	<a href="/Events/List" class="btn btn-secondary">Geri Dön</a>
+</div>
